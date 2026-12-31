@@ -1,0 +1,6 @@
+{
+  "name": "ChilliGuard",
+  "description": "Instant chilli crop disease scanner that analyzes plant photos to detect diseases, assess plant condition, and recommend precautions, pesticides, and fertilizers alongside live weather and irrigation checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
